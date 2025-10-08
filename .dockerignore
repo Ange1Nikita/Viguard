@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Documentation
+*.md
+docs/
+
+# CI/CD
+.github/
+
+# Environment & Data
+.env
+.env.local
+.env.example
+data/
+*.db
+*.log
+
+# Temporary
+*.tmp
+temp/
+tmp/
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Dev dependencies
+requirements-dev.txt
+Makefile
+pytest.ini
+
